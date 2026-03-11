@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "titulo": "tarea12",
+    "descripcion": "tarea12",
+    "completado": true
+  },
+  {
+    "id": 2,
+    "titulo": "Pasear al perro",
+    "descripcion": "Sacar a pasear al perro por el parque",
+    "completado": false
+  },
+  {
+    "id": 3,
+    "titulo": "Ejercicio de Node",
+    "descripcion": "Terminar ejercicio de Node con Express",
+    "completado": false
+  },
+  {
+    "id": 4,
+    "titulo": "Leer documentación",
+    "descripcion": "Leer la documentación de Express 5",
+    "completado": true
+  },
+  {
+    "id": 5,
+    "titulo": "Nueva tarea",
+    "descripcion": "Descripción de la nueva tarea",
+    "completado": false
+  },
+  {
+    "id": 10,
+    "titulo": "tareadiez",
+    "descripcion": "tarea10",
+    "completado": false
+  },
+  {
+    "id": 12,
+    "titulo": "tarea11",
+    "descripcion": "tarea11",
+    "completado": false
+  }
+]
